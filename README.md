@@ -11,7 +11,7 @@ Can only create panels with hole counts of even numbers due to no availible refe
 
 # Multiboard Offline Generator
 
-A robust, local offline generator for [Multiboard.io](https://www.multiboard.io/) arrays. When the official cloud generator is down, or if you prefer a fully local workflow, this OpenSCAD script allows you to procedurally generate exact custom board sizes with proper flat boundary edges.
+A robust, local offline generator for [Multiboard.io](https://www.multiboard.io/) arrays. When the official cloud generator is down, or if you prefer a fully local workflow, this OpenSCAD script allows you to procedurally generate exact custom board sizes with proper flat boundary edges. Currently only supports octogon plates, though I plan to add square plates in the future.
 
 ## Features
 * **Zero Latency:** Renders entirely locally on your machine.
