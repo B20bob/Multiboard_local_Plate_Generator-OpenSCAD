@@ -1,8 +1,13 @@
 Multiboard_Local_Tile_Generator
 
+## Visual Preview
+
+Below is an example of the generator running inside OpenSCAD with the Customizer panel active, alongside a finished sliced preview of a generated board.
+
+![OpenSCAD Customizer Preview](images/customizer_preview.png)
 
 
->> Use v1.1.3.
+>> Use v1.1.3. (v1.1.4 is for testing purposes only and does not fuction properly).
 
 Can only create panels with hole counts of even numbers due to no availible reference files in 1x1 size.
 
