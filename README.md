@@ -1,6 +1,5 @@
 Multiboard_Local_Tile_Generator
-Created with the help of Gemini.
-See more info on the gemini conversation at: https://share.gemini.google/HA61nGMQUNdf
+
 
 
 >> Use v1.1.3.
